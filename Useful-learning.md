@@ -5,6 +5,7 @@
 1. Python 3 Virtual environment installation and usage
      - https://www.liquidweb.com/kb/how-to-setup-a-python-virtual-environment-on-ubuntu-18-04/
    ```note
+   Note:
    update-alternatives makes system-wise change for python versions
    virtualenv or pyenv can manage version for each project (or directory). 
    ```
