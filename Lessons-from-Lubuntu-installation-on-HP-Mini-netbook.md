@@ -1,6 +1,3 @@
-# Lessons from Lubuntu installation on HP Mini netbook
-
-***
 ### Lubuntu bootable image creation
    - https://isaacs.pw/2020/06/installing-linux-lubuntu-20-04-lts-onto-a-pipo-x7-mini-pc-intel-z3736f/
 
